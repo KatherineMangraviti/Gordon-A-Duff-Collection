@@ -8,7 +8,7 @@ credits: true
 # Look in _includes/feature for options to easily add features to the page
 ---
 
-{% include feature/jumbotron.html objectid="[https://i0.wp.com/jacksonupperco.com/wp-content/uploads/2015/07/marty-01.jpg?ssl=1](https://i0.wp.com/jacksonupperco.com/wp-content/uploads/2015/07/goodyear-television-playhouse-marty.jpg?ssl=1)" %}
+{% include feature/jumbotron.html objectid="https://i0.wp.com/jacksonupperco.com/wp-content/uploads/2015/07/marty-01.jpg?ssl=1](https://i0.wp.com/jacksonupperco.com/wp-content/uploads/2015/07/goodyear-television-playhouse-marty.jpg?ssl=1)" %}
 
 {% include feature/nav-menu.html sections="About the Collection;About the About Page" %}
 
