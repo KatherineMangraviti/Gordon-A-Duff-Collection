@@ -1,9 +1,9 @@
 field,display_name,browse_link,external_link
 title,Title,
-creator,Creator,
+creator,Creator,true
 recipient,Recipient
 format,Format,
-genre,Genre
+genre,Genre,true
 date,Date Created,
 median,Median
 transcription,Transcription
