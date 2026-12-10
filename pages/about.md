@@ -10,7 +10,9 @@ credits: true
 
 {% include feature/jumbotron.html objectid="https://i0.wp.com/jacksonupperco.com/wp-content/uploads/2015/07/goodyear-television-playhouse-marty.jpg?ssl=1" %}
 
-{% include feature/nav-menu.html sections="About the Collection;About the About Page" %}
+{% include feature/nav-menu.html sections="About the Collection" %}
+
+## Biographical Note
 
 ## About the Collection
 
