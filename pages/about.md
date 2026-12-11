@@ -23,9 +23,9 @@ In particular, “The Philco Television Playhouse” was one of the most respect
 Gordon retired in 1962. He married Roseclaire Ludvigh and had two sons, Gordon and Christopher, whom he raised in Norfolk, Connecticut. He passed away on December 4, 1975.
 
 Sources:
-https://www.nytimes.com/1975/12/04/archives/gordon-duff-66-producer-of-tv-dramas-of-the-50s.html
-https://www.imdb.com/name/nm0240378/bio/?ref_=nm_ov_ql_1
-https://en.wikipedia.org/wiki/The_Philco_Television_Playhouse 
+[Gordon Duff, 66, Producer of TV Dramas of the 50s, The New York Times](https://www.nytimes.com/1975/12/04/archives/gordon-duff-66-producer-of-tv-dramas-of-the-50s.html)
+[Gordon Duff, IMDB](https://www.imdb.com/name/nm0240378/bio/?ref_=nm_ov_ql_1)
+[The Philco Television Playhouse](https://en.wikipedia.org/wiki/The_Philco_Television_Playhouse)
 {% include feature/pdf.html objectid="GAD-B01-017" %}
 
 ## External Sources
