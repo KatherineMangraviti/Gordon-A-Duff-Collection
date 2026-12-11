@@ -14,6 +14,28 @@ credits: true
 
 ## Biographical Note
 
+Gordon Adams Duff was born on June 8, 1909, in Dundee, Scotland. At eighteen months of age, Gordon and his parents emigrated to Boston, where he attended local schools and paid for his Emerson College tuition by playing walk-on roles with theatrical companies visiting Boston. After graduating from Emerson, he lived in Dorchester, Massachusetts and taught public speaking and English at the Oxford School of Business Administration in Cambridge. During the summers, he worked as an assistant stage manager at Lakewood Theatre in Skowhegan, Maine. When one of the plays he was associated with, “Mr. and Mrs. North,” went to Broadway, Gordon resigned from teaching and went with the show to New York. During World War II, he was a stage manager for a touring company of “Junior Miss” on the USO circuit and later became a drill press operator in a defense plant at Norwalk, Connecticut.
+In 1947, a friend at NBC invited Gordon to work for the network. He worked for NBC until he came under contract to the CBS Television Network in 1956. Working for NBC and CBS, he produced some of the major dramatic shows between 1955 and 1961, such as “The Philco Television Playhouse,” “Justice,” “Studio One,” “Playhouse 90,” the Nero Wolfe series, a television adaptation of Ernest Hemingway's “The Killers,” and “24 Hours in a Woman's Life,” with Ingrid Bergman. 
+In particular, “The Philco Television Playhouse” was one of the most respected shows of the Golden Age of Television, and won a 1957 Peabody Award and eight Emmy nominations.
+Gordon retired in 1962. He married Roseclaire Ludvigh and had two sons, Gordon and Christopher, whom he raised in Norfolk, Connecticut. He passed away on December 4, 1975.
+
+Sources:
+https://www.nytimes.com/1975/12/04/archives/gordon-duff-66-producer-of-tv-dramas-of-the-50s.html
+https://www.imdb.com/name/nm0240378/bio/?ref_=nm_ov_ql_1
+https://en.wikipedia.org/wiki/The_Philco_Television_Playhouse 
+{% include feature/pdf.html objectid="GAD-B01-017" %}
+
+## External Sources
+
+The following sources are online resources pertaining to Gordon.
+https://www.imdb.com/name/nm0240378/
+https://www.nytimes.com/1975/12/04/archives/gordon-duff-66-producer-of-tv-dramas-of-the-50s.html
+https://www.imdb.com/name/nm0240378/bio/?ref_=nm_ov_ql_1 
+https://www.nytimes.com/1956/10/01/archives/duff-to-produce-for-studio-one-newcomer-at-cbs-moving-in-to-replace.html 
+https://interviews.televisionacademy.com/interviews/delbert-mann?chapter=5&clip=61447#full-interview 
+https://en.wikipedia.org/wiki/The_Philco_Television_Playhouse 
+<img width="468" height="251" alt="image" src="https://github.com/user-attachments/assets/2e2addcc-5221-4cd7-80f4-c183a70bf2d2" />
+
 ## About the Collection
 
 This site is generated using [CollectionBuilder-GH](https://collectionbuilding.github.io/gh/), a project to create a free and simple digital collection using [GitHub Pages](https://pages.github.com/) from: 
