@@ -23,20 +23,19 @@ In particular, “The Philco Television Playhouse” was one of the most respect
 Gordon retired in 1962. He married Roseclaire Ludvigh and had two sons, Gordon and Christopher, whom he raised in Norfolk, Connecticut. He passed away on December 4, 1975.
 
 Sources:
-[Gordon Duff, 66, Producer of TV Dramas of the 50s, The New York Times](https://www.nytimes.com/1975/12/04/archives/gordon-duff-66-producer-of-tv-dramas-of-the-50s.html)
-[Gordon Duff, IMDB](https://www.imdb.com/name/nm0240378/bio/?ref_=nm_ov_ql_1)
-[The Philco Television Playhouse](https://en.wikipedia.org/wiki/The_Philco_Television_Playhouse)
+[Gordon Duff, 66, Producer of TV Dramas of the 50s, The New York Times](https://www.nytimes.com/1975/12/04/archives/gordon-duff-66-producer-of-tv-dramas-of-the-50s.html) <br>
+[Gordon Duff, IMDB](https://www.imdb.com/name/nm0240378/bio/?ref_=nm_ov_ql_1) <br>
+[The Philco Television Playhouse](https://en.wikipedia.org/wiki/The_Philco_Television_Playhouse) <br>
 
 ## External Sources
 
 The following sources are online resources pertaining to Gordon:
 
-https://www.imdb.com/name/nm0240378/
-https://www.nytimes.com/1975/12/04/archives/gordon-duff-66-producer-of-tv-dramas-of-the-50s.html
-https://www.imdb.com/name/nm0240378/bio/?ref_=nm_ov_ql_1 
-https://www.nytimes.com/1956/10/01/archives/duff-to-produce-for-studio-one-newcomer-at-cbs-moving-in-to-replace.html 
-https://interviews.televisionacademy.com/interviews/delbert-mann?chapter=5&clip=61447#full-interview 
-https://en.wikipedia.org/wiki/The_Philco_Television_Playhouse 
+[Gordon Duff, IMDB](https://www.imdb.com/name/nm0240378/bio/?ref_=nm_ov_ql_1) <br>
+[Gordon Duff, 66, Producer of TV Dramas of the 50s, The New York Times](https://www.nytimes.com/1975/12/04/archives/gordon-duff-66-producer-of-tv-dramas-of-the-50s.html) <br>
+[DUFF TO PRODUCE FOR 'STUDIO ONE'; Newcomer at C.B.S. Moving In to Replace Herridge, Who Is Doing New Series Sherwood Contest Set](https://www.nytimes.com/1956/10/01/archives/duff-to-produce-for-studio-one-newcomer-at-cbs-moving-in-to-replace.html) <br>
+[Delbert Mann: 30 Years of Interviews: The Stories That Started It All](https://interviews.televisionacademy.com/interviews/delbert-mann?chapter=5&clip=61447#full-interview) <br>
+[The Philco Television Playhouse](https://en.wikipedia.org/wiki/The_Philco_Television_Playhouse) <br>
 
 ## About the Collection
 
