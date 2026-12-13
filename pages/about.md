@@ -21,6 +21,7 @@ In 1947, a friend at NBC invited Gordon to work for the network. He worked for N
 Gordon retired in 1962. He married Roseclaire Ludvigh and had two sons, Gordon and Christopher, whom he raised in Norfolk, Connecticut. He passed away on December 4, 1975.
 
 Sources: <br>
+GAD-B01-017 <br>
 [Gordon Duff, 66, Producer of TV Dramas of the 50s, The New York Times](https://www.nytimes.com/1975/12/04/archives/gordon-duff-66-producer-of-tv-dramas-of-the-50s.html) <br>
 [Gordon Duff, IMDB](https://www.imdb.com/name/nm0240378/bio/?ref_=nm_ov_ql_1) <br>
 [The Philco Television Playhouse](https://en.wikipedia.org/wiki/The_Philco_Television_Playhouse) <br>
